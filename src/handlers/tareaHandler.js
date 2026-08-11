@@ -1,4 +1,4 @@
-const Tarea = require("../entities/tarea");
+const Tarea = require("../entities/Tarea");
 
 // ===============================
 // MAPEOS DE ESTADO Y PRIORIDAD
